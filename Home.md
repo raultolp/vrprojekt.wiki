@@ -10,7 +10,7 @@ Eesmärgiks teha veebileht, kus millel asub personaalne Rahaplaneerija. Pealehel
 
 * Kasutatavad tehnoloogiad: Java Spring, MySQL, HTML, CSS (Sass), JavaScript
 
-* Liikmed:
+Projekti liikmed:
 1. Liisi Rammo - disainer, Java, HTML, SQL
 1. Martin Piir - HTML, CSS, JavaScript, Java
 1. Raul Tölp - HTML, CSS, Java, SQL
