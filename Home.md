@@ -9,7 +9,7 @@ Projekti liikmed: Liisi Rammo, Martin Piir, Raul Tölp
 * Kasutatavad tehnoloogiad: Java Spring, MySQL, HTML, CSS (Sass), JavaScript
 * Liikmed:
 1. Liisi Rammo - disainer, Java, HTML, SQL
-1. Martin Piir - HTML, CSS, Javascript, Java
+1. Martin Piir - HTML, CSS, JavaScript, Java
 1. Raul Tölp - HTML, CSS, Java, SQL
 
 Kõik üritava teha kõiki asju, et asjad arusaadavaks ja selgeks saada.
