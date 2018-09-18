@@ -2,9 +2,9 @@
 
 Projekti liikmed: Liisi Rammo, Martin Piir, Raul Tölp
 
-
-### Projekti plaan
 ## 1. etapp
+
+#### Projektiplaan
 
 * Kasutatavad tehnoloogiad: Java Spring, MySQL, HTML, CSS (Sass), JavaScript
 * Liikmed:
