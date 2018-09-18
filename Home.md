@@ -4,11 +4,12 @@ Projekti liikmed: Liisi Rammo, Martin Piir, Raul Tölp
 
 ## 1. etapp
 
-Eesmärgiks teha veebileht, kus millel asub personaalne Rahaplaneerija. Pealehelt saab siseneda personaalsete andmete lehele läbi erinevate autoriseerimise võimaluste. Kasutaja poolt sisestatavad kulud/tulud pannakse SQL andmebaasi. Hiljem saab ülevaateid vaadata tabeli ja graafikuna. Lisatud on planeerija, kuhu saab lisada oletatavad kulud kuus ja siis hiljem võrrelda, kas tegelikkus vastab planeeritavale.
-
 #### Projektiplaan
 
+Eesmärgiks teha veebileht, kus millel asub personaalne Rahaplaneerija. Pealehelt saab siseneda personaalsete andmete lehele läbi erinevate autoriseerimise võimaluste. Kasutaja poolt sisestatavad kulud/tulud pannakse SQL andmebaasi. Hiljem saab ülevaateid vaadata tabeli ja graafikuna. Lisatud on planeerija, kuhu saab lisada oletatavad kulud kuus ja siis hiljem võrrelda, kas tegelikkus vastab planeeritavale.
+
 * Kasutatavad tehnoloogiad: Java Spring, MySQL, HTML, CSS (Sass), JavaScript
+
 * Liikmed:
 1. Liisi Rammo - disainer, Java, HTML, SQL
 1. Martin Piir - HTML, CSS, JavaScript, Java
