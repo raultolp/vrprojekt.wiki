@@ -2,6 +2,8 @@
 
 Projekti liikmed: Liisi Rammo, Martin Piir, Raul Tölp
 
+
+### Projekti plaan
 ## 1. etapp
 
 * Kasutatavad tehnoloogiad: Java Spring, MySQL, HTML, CSS (Sass), JavaScript
@@ -14,7 +16,8 @@ Kõik üritava teha kõiki asju, et asjad arusaadavaks ja selgeks saada.
 Ülesannete jagamine käib jooksvalt vastavalt vajadustele. Juhtimine on Agile. Aega on kõigil ühtlaselt vähe, kuid meil on regulaarne kokkusaamine iga teisipäev, kus teeme koos asju mitu tundi. Lisaks sellele on pidev suhtlus messengeris oma loodud grupis, kus saab jooksvaid küsimusi arutada.
 
 * Kasutatavad tehnilised võtted ja punktiarvestus: https://docs.google.com/spreadsheets/d/1aTrNj6Yz1UVffhPgsLReOdCNkvVLywx4ykOHKvrgcHs/edit
-*
+* Prototüüp: * Protüüp: https://docs.google.com/presentation/d/1OzLTy8ztKA95wIj_4PzN28eavmJwx0PNLxBulVcwjSc/edit#slide=id.p
+
 
 
 
